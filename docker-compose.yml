@@ -1,0 +1,13 @@
+services:
+  app:
+    image: ghcr.io/rubene107/test:latest
+    container_name: test-app
+    restart: unless-stopped
+    networks:
+      atlas_default:
+        aliases:
+          - test-app
+
+networks:
+  atlas_default:
+    external: true
